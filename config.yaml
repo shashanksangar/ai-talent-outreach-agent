@@ -1,0 +1,46 @@
+# Configuration for AI Talent Outreach Agent
+
+# Message generation settings
+message_generation:
+  model: "claude-sonnet-4-5"
+  temperature: 0.7  # Higher for more creative messages
+  max_tokens: 800
+
+# Message tone and style
+message_style:
+  tone: "professional_friendly"  # professional, friendly, conversational
+  formality: "medium"  # formal, medium, casual
+  length: "medium"  # short (300 words), medium (500 words), long (800 words)
+  personalization_depth: "high"  # minimal, moderate, high
+
+# Content inclusion
+content:
+  reference_publications: true
+  mention_research_interests: true
+  highlight_skill_match: true
+  include_team_context: true
+  add_social_proof: true
+
+# Outreach strategy
+outreach:
+  emphasize_learning_opportunity: true
+  focus_on_impact: true
+  mention_company_challenges: true
+  include_timeline: false
+
+# Batch processing
+batch_processing:
+  parallel_processing: false
+  rate_limit_ms: 1000
+
+# Output formats
+output:
+  format: json  # json, csv, email
+  include_metadata: true
+  include_timestamp: true
+
+# Recipient settings
+recipient_preferences:
+  title_matching: true  # Only send to specific seniority levels
+  location_matching: false
+  availability_assumption: true
